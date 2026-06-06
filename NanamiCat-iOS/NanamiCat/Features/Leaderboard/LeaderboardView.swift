@@ -36,7 +36,7 @@ struct LeaderboardView: View {
                                 .frame(width: 24)
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(entry.nickname).font(.body.weight(.semibold))
-                                Text("\(L10n.t(.textClears, locale: store.locale)) \(entry.textClears) · \(L10n.t(.imageClears, locale: store.locale)) \(entry.imageClears)")
+                                Text("\(L10n.t(.textClears, locale: store.locale)) \(entry.textClears)")
                                     .font(.caption)
                                     .foregroundStyle(palette.muted)
                             }

@@ -191,51 +191,6 @@ struct PawAccent: View {
     }
 }
 
-struct PuzzleModeSegment: View {
-    @Binding var mode: PuzzleMode
-    let locale: AppLocale
-    let palette: AppPalette
-    let onSelect: (PuzzleMode) -> Void
-
-    var body: some View {
-        HStack(spacing: 4) {
-            segmentButton(.text, label: L10n.t(.modeText, locale: locale))
-            segmentButton(.image, label: L10n.t(.modeImage, locale: locale))
-        }
-        .padding(4)
-        .background(palette.surface, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: 10, style: .continuous)
-                .stroke(palette.muted.opacity(0.25), lineWidth: 1)
-        )
-    }
-
-    private func segmentButton(_ value: PuzzleMode, label: String) -> some View {
-        Button {
-            guard mode != value else { return }
-            onSelect(value)
-            Haptics.light()
-        } label: {
-            Text(label)
-                .font(.caption.weight(.semibold))
-                .foregroundStyle(mode == value ? palette.ink : palette.muted)
-                .frame(minWidth: 72, minHeight: 32)
-                .background(
-                    mode == value ? palette.accentSoft : Color.clear,
-                    in: RoundedRectangle(cornerRadius: 8, style: .continuous)
-                )
-                .overlay {
-                    if mode == value {
-                        RoundedRectangle(cornerRadius: 8, style: .continuous)
-                            .stroke(palette.accent.opacity(0.55), lineWidth: 1)
-                    }
-                }
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(mode == value ? .isSelected : [])
-    }
-}
-
 struct GameBoardFrame<Content: View>: View {
     let palette: AppPalette
     @ViewBuilder var content: () -> Content

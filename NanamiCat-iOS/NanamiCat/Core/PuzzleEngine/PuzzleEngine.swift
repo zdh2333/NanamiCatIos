@@ -10,12 +10,9 @@ struct PuzzleDataBundle: Codable {
     let textGroupBank: [TextGroup]
     let puzzleThemes: [String]
     let redHerringNotes: [String]
-    let visualConceptSets: [[String]]
     let englishPuzzleTerms: [String: String]
-    let englishImageHints: [String]
     let maxMistakes: Int
     let textPuzzleCount: Int
-    let imagePuzzleCount: Int
 }
 
 enum PuzzleCatalog {
@@ -30,7 +27,6 @@ enum PuzzleCatalog {
     }()
 
     static var textPuzzles: [Puzzle] { PuzzleEngine.buildTextPuzzles(from: shared) }
-    static var imagePuzzles: [Puzzle] { PuzzleEngine.buildImagePuzzles(from: shared) }
 }
 
 enum PuzzleEngine {
@@ -77,39 +73,6 @@ enum PuzzleEngine {
         }
     }
 
-    static func buildImagePuzzles(from data: PuzzleDataBundle) -> [Puzzle] {
-        data.visualConceptSets.enumerated().map { puzzleIndex, concepts in
-            let puzzleID = String(format: "image-%02d", puzzleIndex + 1)
-            let sheet = "bonus-sheet-\(String(format: "%02d", puzzleIndex + 1))"
-            let groups: [PuzzleGroup] = concepts.enumerated().map { groupIndex, concept in
-                let items = (0..<4).map { itemIndex in
-                    let cell = groupIndex * 4 + itemIndex
-                    return PuzzleItem(
-                        id: "image-\(puzzleIndex)-\(groupIndex)-\(itemIndex)",
-                        sheet: sheet,
-                        cell: cell,
-                        alt: "\(concept) \(itemIndex + 1)"
-                    )
-                }
-                return PuzzleGroup(
-                    id: "\(puzzleID)-g\(groupIndex)",
-                    name: concept,
-                    level: min(4, groupIndex + 1),
-                    items: items
-                )
-            }
-            return Puzzle(
-                id: puzzleID,
-                label: "图片题 \(puzzleIndex + 1)",
-                theme: "视觉线索 \(puzzleIndex + 1)",
-                type: .image,
-                difficulty: min(4, 2 + puzzleIndex / 7),
-                redHerring: "图片题会共享颜色、形状和构图，真正答案优先看物体、动作、材质和位置。",
-                groups: groups
-            )
-        }
-    }
-
     static func allItems(in puzzle: Puzzle) -> [PuzzleItem] {
         puzzle.groups.flatMap(\.items)
     }
@@ -135,32 +98,18 @@ enum PuzzleLocalization {
     }
 
     static func puzzleLabel(_ puzzle: Puzzle, locale: AppLocale) -> String {
-        let number = Int(puzzle.id.split(separator: "-").last ?? "0") ?? 0
         if locale == .en {
-            return puzzle.type == .image ? "Image puzzle \(number)" : "Text puzzle \(number)"
+            let number = Int(puzzle.id.split(separator: "-").last ?? "0") ?? 0
+            return "Text puzzle \(number)"
         }
         return puzzle.label
     }
 
     static func puzzleTheme(_ puzzle: Puzzle, locale: AppLocale) -> String {
-        if puzzle.type == .image {
-            let number = Int(puzzle.id.split(separator: "-").last ?? "0") ?? 0
-            return locale == .en ? "Visual clues \(number)" : puzzle.theme
-        }
-        return term(puzzle.theme, locale: locale)
+        term(puzzle.theme, locale: locale)
     }
 
     static func itemLabel(_ item: PuzzleItem, locale: AppLocale) -> String {
-        if let label = item.label {
-            return term(label, locale: locale)
-        }
-        guard let alt = item.alt else { return item.id }
-        if locale == .zh { return alt }
-        let parts = alt.split(separator: " ")
-        if parts.count >= 2, let last = parts.last, Int(last) != nil {
-            let base = parts.dropLast().joined(separator: " ")
-            return "\(term(base, locale: locale)) \(last)"
-        }
-        return term(alt, locale: locale)
+        term(item.label, locale: locale)
     }
 }

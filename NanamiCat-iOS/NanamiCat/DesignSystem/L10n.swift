@@ -6,9 +6,9 @@ enum L10n {
     }
 
     enum Key: Hashable {
-        case appName, kicker, modeText, modeImage, mistakes, shuffle, clear, hint, submit, next, share
-        case leaderboard, contribute, settings, playerName, saveName, totalScore, textClears, imageClears
-        case intro, imageIntro, chooseFour, wrong, out, complete, savedScore, needsName, abstractTitle
+        case appName, kicker, mistakes, shuffle, clear, hint, submit, next, share
+        case leaderboard, contribute, settings, playerName, saveName, totalScore, textClears
+        case intro, chooseFour, wrong, out, complete, savedScore, needsName, abstractTitle
         case leaderboardLead, contributeLead, emptyLeaderboard, submitPuzzle, puzzleTitle, groupName, wordsPlaceholder, savePuzzle
         case sponsorTitle, sponsorBody, rulesTitle, rulesBody, language, theme, themeFooter, recent, pendingSaved
     }
@@ -17,8 +17,6 @@ enum L10n {
         .zh: [
             .appName: "四格寻踪",
             .kicker: "每日分类谜题",
-            .modeText: "文字题",
-            .modeImage: "图片题",
             .mistakes: "失误",
             .shuffle: "打乱",
             .clear: "取消",
@@ -33,9 +31,7 @@ enum L10n {
             .saveName: "保存昵称",
             .totalScore: "总分",
             .textClears: "文字通关",
-            .imageClears: "图片通关",
             .intro: "找出四组隐藏关联，每组四个项目。",
-            .imageIntro: "图片题：先看画面里最直接的物体、场景、动作和表面线索，每组四张。",
             .chooseFour: "请先选择 4 个项目再提交。",
             .wrong: "这四个项目不在同一组，再试一次。",
             .out: "失误次数已用完，继续尝试完成本题。",
@@ -43,7 +39,7 @@ enum L10n {
             .savedScore: "成绩已写入排行榜。",
             .needsName: "设置昵称后会把通关写入排行榜。",
             .abstractTitle: "本题最抽象的一组",
-            .leaderboardLead: "留下昵称后，文字题通关 1 分，图片题通关 3 分。",
+            .leaderboardLead: "留下昵称后，每通关一题得 1 分。",
             .contributeLead: "输入 4 组相关词，投稿会先进入 pending 状态。",
             .emptyLeaderboard: "还没有成绩，先通关一题。",
             .submitPuzzle: "提交谜题",
@@ -64,8 +60,6 @@ enum L10n {
         .en: [
             .appName: "FourFind",
             .kicker: "Daily category puzzle",
-            .modeText: "Text",
-            .modeImage: "Images",
             .mistakes: "Mistakes",
             .shuffle: "Shuffle",
             .clear: "Clear",
@@ -80,9 +74,7 @@ enum L10n {
             .saveName: "Save name",
             .totalScore: "Score",
             .textClears: "Text clears",
-            .imageClears: "Image clears",
             .intro: "Find four hidden groups of four.",
-            .imageIntro: "Image mode: group the four images that share the same clue.",
             .chooseFour: "Select four items before submitting.",
             .wrong: "Those four items are not in the same group.",
             .out: "No mistakes left. Keep trying.",
@@ -90,7 +82,7 @@ enum L10n {
             .savedScore: "Score saved to the leaderboard.",
             .needsName: "Set a nickname to save your score.",
             .abstractTitle: "Most abstract group",
-            .leaderboardLead: "Text clears score 1 point. Image clears score 3.",
+            .leaderboardLead: "Each clear scores 1 point.",
             .contributeLead: "Submit four groups of four words. Review status starts as pending.",
             .emptyLeaderboard: "No scores yet. Clear a puzzle first.",
             .submitPuzzle: "Submit puzzle",

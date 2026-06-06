@@ -9,7 +9,6 @@ enum AppLocale: String, CaseIterable, Identifiable, Codable {
 
 enum PuzzleMode: String, CaseIterable, Identifiable, Codable {
     case text
-    case image
 
     var id: String { rawValue }
 }
@@ -49,10 +48,7 @@ enum AppThemeID: String, CaseIterable, Identifiable, Codable {
 
 struct PuzzleItem: Identifiable, Hashable, Codable {
     let id: String
-    var label: String?
-    var sheet: String?
-    var cell: Int?
-    var alt: String?
+    var label: String
 }
 
 struct PuzzleGroup: Identifiable, Hashable, Codable {
@@ -76,7 +72,6 @@ struct Player: Codable, Hashable {
     let id: String
     var nickname: String
     var textClears: Int
-    var imageClears: Int
     var totalScore: Int
     var createdAt: String?
     var updatedAt: String?
@@ -84,7 +79,6 @@ struct Player: Codable, Hashable {
     enum CodingKeys: String, CodingKey {
         case id, nickname
         case textClears = "text_clears"
-        case imageClears = "image_clears"
         case totalScore = "total_score"
         case createdAt = "created_at"
         case updatedAt = "updated_at"
@@ -96,7 +90,6 @@ struct LeaderboardEntry: Identifiable, Hashable, Codable {
     let entryID: String
     let nickname: String
     let textClears: Int
-    let imageClears: Int
     let totalScore: Int
     let updatedAt: String?
 
@@ -104,7 +97,6 @@ struct LeaderboardEntry: Identifiable, Hashable, Codable {
         case entryID = "id"
         case nickname
         case textClears = "text_clears"
-        case imageClears = "image_clears"
         case totalScore = "total_score"
         case updatedAt = "updated_at"
     }
@@ -134,7 +126,6 @@ struct PuzzleSubmissionResponse: Codable {
 enum UserDefaultsKeys {
     static let locale = "nanamicat.locale"
     static let theme = "nanamicat.theme"
-    static let mode = "nanamicat.mode"
     static let nickname = "nanamicat.nickname"
     static let playerId = "nanamicat.playerId"
 }

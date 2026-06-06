@@ -12,8 +12,6 @@ struct GameView: View {
 
     @State private var unlockCelebrationTick = 0
 
-    private var isImageMode: Bool { store.mode == .image }
-
     var body: some View {
         let palette = AppPalette.palette(for: store.theme, colorScheme: colorScheme)
 
@@ -22,9 +20,6 @@ struct GameView: View {
                 header(palette: palette)
                 if !viewModel.solvedGroups.isEmpty {
                     solvedSection(palette: palette)
-                }
-                if isImageMode {
-                    imageHintsSection(palette: palette)
                 }
                 statusLine(palette: palette)
                 board(palette: palette)
@@ -74,16 +69,11 @@ struct GameView: View {
 
             Spacer(minLength: 8)
 
-            VStack(alignment: .trailing, spacing: 8) {
-                HStack(spacing: 6) {
-                    NanamiCatMascot(size: .mini)
-                    Text("\(L10n.t(.mistakes, locale: store.locale)) \(viewModel.mistakes)/\(viewModel.maxMistakes)")
-                        .font(.caption.monospacedDigit())
-                        .foregroundStyle(viewModel.mistakes >= viewModel.maxMistakes ? .red : palette.muted)
-                }
-                PuzzleModeSegment(mode: $store.mode, locale: store.locale, palette: palette) { mode in
-                    viewModel.chooseMode(mode)
-                }
+            HStack(spacing: 6) {
+                NanamiCatMascot(size: .mini)
+                Text("\(L10n.t(.mistakes, locale: store.locale)) \(viewModel.mistakes)/\(viewModel.maxMistakes)")
+                    .font(.caption.monospacedDigit())
+                    .foregroundStyle(viewModel.mistakes >= viewModel.maxMistakes ? .red : palette.muted)
             }
         }
     }
@@ -101,41 +91,6 @@ struct GameView: View {
             return ["", "明黄", "青绿", "靛蓝", "紫玄"][min(level, 4)]
         }
         return ["", "Yellow", "Green", "Blue", "Purple"][min(level, 4)]
-    }
-
-    @ViewBuilder
-    private func imageHintsSection(palette: AppPalette) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            HStack(spacing: 8) {
-                NanamiCatMascot(size: .mini)
-                Text(store.locale == .zh ? "图片题线索" : "Image clues")
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(palette.muted)
-            }
-            ForEach(imageHints(for: store.locale), id: \.self) { hint in
-                Text(hint)
-                    .font(.footnote)
-                    .foregroundStyle(palette.ink.opacity(0.85))
-                    .frame(maxWidth: .infinity, alignment: .leading)
-            }
-        }
-        .padding(12)
-        .background(palette.accentSoft.opacity(0.65), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .stroke(palette.accent.opacity(0.25), lineWidth: 1)
-        )
-    }
-
-    private func imageHints(for locale: AppLocale) -> [String] {
-        if locale == .en {
-            return PuzzleCatalog.shared.englishImageHints
-        }
-        return [
-            "先按看得见的东西找：门、桥、盒子、影子、裂痕、人物动作。",
-            "同组图片通常共享一个明显线索：形状、位置、动作或材质。",
-            "不要一开始就猜寓意，先把画面上最像的四张放在一起。"
-        ]
     }
 
     @ViewBuilder
@@ -206,32 +161,22 @@ struct GameView: View {
 
     @ViewBuilder
     private func tileContent(item: PuzzleItem, selected: Bool, solved: Bool, palette: AppPalette) -> some View {
-        let isImageTile = item.sheet != nil
-        Group {
-            if isImageTile {
-                ImagePuzzleTile(item: item)
-                    .padding(5)
-            } else {
-                Text(PuzzleLocalization.itemLabel(item, locale: store.locale))
-                    .font(.subheadline.weight(.medium))
-                    .multilineTextAlignment(.center)
-                    .minimumScaleFactor(0.7)
-                    .lineLimit(2)
-                    .padding(8)
-                    .frame(maxWidth: .infinity, minHeight: 72)
-            }
-        }
-        .frame(maxWidth: .infinity)
-        .aspectRatio(isImageTile ? 1 : nil, contentMode: .fit)
-        .background(selected ? palette.accentSoft : palette.surface, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-        .overlay(
-            RoundedRectangle(cornerRadius: 12, style: .continuous)
-                .stroke(selected ? palette.accent : palette.muted.opacity(0.25), lineWidth: selected ? 2 : 1)
-        )
-        .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
-        .opacity(solved ? 0.35 : 1)
-        .scaleEffect(selected && !reduceMotion ? 1.03 : 1)
-        .animation(reduceMotion ? nil : .spring(response: 0.25, dampingFraction: 0.75), value: selected)
+        Text(PuzzleLocalization.itemLabel(item, locale: store.locale))
+            .font(.subheadline.weight(.medium))
+            .multilineTextAlignment(.center)
+            .minimumScaleFactor(0.7)
+            .lineLimit(2)
+            .padding(8)
+            .frame(maxWidth: .infinity, minHeight: 72)
+            .background(selected ? palette.accentSoft : palette.surface, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .overlay(
+                RoundedRectangle(cornerRadius: 12, style: .continuous)
+                    .stroke(selected ? palette.accent : palette.muted.opacity(0.25), lineWidth: selected ? 2 : 1)
+            )
+            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+            .opacity(solved ? 0.35 : 1)
+            .scaleEffect(selected && !reduceMotion ? 1.03 : 1)
+            .animation(reduceMotion ? nil : .spring(response: 0.25, dampingFraction: 0.75), value: selected)
     }
 
     @ViewBuilder
@@ -290,49 +235,3 @@ struct GameView: View {
     }
 }
 
-struct ImagePuzzleTile: View {
-    let item: PuzzleItem
-
-    var body: some View {
-        Color.clear
-            .aspectRatio(1, contentMode: .fit)
-            .overlay {
-                GeometryReader { proxy in
-                    sliceView(size: proxy.size)
-                }
-            }
-            .clipShape(RoundedRectangle(cornerRadius: 5, style: .continuous))
-    }
-
-    @ViewBuilder
-    private func sliceView(size: CGSize) -> some View {
-        if let sheet = item.sheet, let cell = item.cell, let image = loadImage(named: sheet) {
-            let col = CGFloat(cell % 4)
-            let row = CGFloat(cell / 4)
-            Image(uiImage: image)
-                .resizable()
-                .scaledToFill()
-                .frame(width: size.width * 4, height: size.height * 4)
-                .offset(x: -col * size.width, y: -row * size.height)
-                .frame(width: size.width, height: size.height)
-                .clipped()
-        } else {
-            Rectangle().fill(Color.gray.opacity(0.15))
-        }
-    }
-
-    private func loadImage(named: String) -> UIImage? {
-        if let image = UIImage(named: named) {
-            return image
-        }
-        if let url = Bundle.main.url(forResource: named, withExtension: "webp", subdirectory: "BonusImages"),
-           let data = try? Data(contentsOf: url) {
-            return UIImage(data: data)
-        }
-        if let url = Bundle.main.url(forResource: named, withExtension: "webp"),
-           let data = try? Data(contentsOf: url) {
-            return UIImage(data: data)
-        }
-        return nil
-    }
-}

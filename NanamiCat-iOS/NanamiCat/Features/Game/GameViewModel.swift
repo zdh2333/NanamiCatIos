@@ -1,5 +1,4 @@
 import Foundation
-import UIKit
 
 @MainActor
 final class GameViewModel: ObservableObject {
@@ -15,36 +14,19 @@ final class GameViewModel: ObservableObject {
 
     private let store: UserDefaultsStore
     private var textIndex: Int
-    private var imageIndex: Int
 
     var maxMistakes: Int { PuzzleCatalog.shared.maxMistakes }
 
     init(store: UserDefaultsStore) {
         self.store = store
         textIndex = PuzzleEngine.todayIndex(count: PuzzleCatalog.shared.textPuzzleCount)
-        imageIndex = PuzzleEngine.todayIndex(count: PuzzleCatalog.shared.imagePuzzleCount)
-        puzzle = store.mode == .image ? PuzzleCatalog.imagePuzzles[imageIndex] : PuzzleCatalog.textPuzzles[textIndex]
+        puzzle = PuzzleCatalog.textPuzzles[textIndex]
         resetBoard()
-        message = store.mode == .image ? L10n.t(.imageIntro, locale: store.locale) : L10n.t(.intro, locale: store.locale)
+        message = L10n.t(.intro, locale: store.locale)
     }
 
     func reloadForSettingsChange() {
-        loadPuzzle(for: store.mode)
-    }
-
-    func chooseMode(_ mode: PuzzleMode) {
-        guard store.mode != mode else { return }
-        store.mode = mode
-        loadPuzzle(for: mode)
-    }
-
-    private func loadPuzzle(for mode: PuzzleMode) {
-        let pool = mode == .image ? PuzzleCatalog.imagePuzzles : PuzzleCatalog.textPuzzles
-        let index = mode == .image ? imageIndex : textIndex
-        guard pool.indices.contains(index) else { return }
-        puzzle = pool[index]
-        resetRound()
-        message = mode == .image ? L10n.t(.imageIntro, locale: store.locale) : L10n.t(.intro, locale: store.locale)
+        message = L10n.t(.intro, locale: store.locale)
     }
 
     func toggleSelection(_ item: PuzzleItem) {
@@ -111,15 +93,10 @@ final class GameViewModel: ObservableObject {
     }
 
     func nextPuzzle() {
-        if store.mode == .image {
-            imageIndex = (imageIndex + 1) % PuzzleCatalog.shared.imagePuzzleCount
-            puzzle = PuzzleCatalog.imagePuzzles[imageIndex]
-        } else {
-            textIndex = (textIndex + 1) % PuzzleCatalog.shared.textPuzzleCount
-            puzzle = PuzzleCatalog.textPuzzles[textIndex]
-        }
+        textIndex = (textIndex + 1) % PuzzleCatalog.shared.textPuzzleCount
+        puzzle = PuzzleCatalog.textPuzzles[textIndex]
         resetRound()
-        message = store.mode == .image ? L10n.t(.imageIntro, locale: store.locale) : L10n.t(.intro, locale: store.locale)
+        message = L10n.t(.intro, locale: store.locale)
     }
 
     func shareText() -> String {
