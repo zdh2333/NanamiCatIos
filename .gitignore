@@ -1,0 +1,10 @@
+.DS_Store
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Node (puzzle export scripts)
+node_modules/
+npm-debug.log*

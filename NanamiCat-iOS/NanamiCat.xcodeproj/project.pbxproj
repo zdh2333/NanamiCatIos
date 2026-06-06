@@ -1,0 +1,405 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0255639DC6B34E0080E691DA /* DesignSystem/L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65A2610E6BDD459CBF053D3A /* DesignSystem/L10n.swift */; };
+		0B05AE4F2C984FF4ACC856A7 /* Features/Contribute/ContributeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E13A2D0362944C38BC05F8D /* Features/Contribute/ContributeView.swift */; };
+		0B0896EF309747E1B5CD3E79 /* Resources/BonusImages/bonus-sheet-20.webp in Resources */ = {isa = PBXBuildFile; fileRef = FC9EBD2C5B9E4D3090A9ACBD /* Resources/BonusImages/bonus-sheet-20.webp */; };
+		0C2E266CE09A47089F2F2CD2 /* Resources/BonusImages/bonus-sheet-10.webp in Resources */ = {isa = PBXBuildFile; fileRef = CDB6E7A7916649E8A4238C6B /* Resources/BonusImages/bonus-sheet-10.webp */; };
+		0F882654EDF141E381D54277 /* App/NanamiCatApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F3C80BF5CB4824B21D8141 /* App/NanamiCatApp.swift */; };
+		14C6EB80C2E742F19957AC78 /* Resources/BonusImages/bonus-sheet-05.webp in Resources */ = {isa = PBXBuildFile; fileRef = F1812A35489D46EE99C031CA /* Resources/BonusImages/bonus-sheet-05.webp */; };
+		1574D19CFA574D279E79F7C6 /* Resources/BonusImages/bonus-sheet-19.webp in Resources */ = {isa = PBXBuildFile; fileRef = 8CAD8498FAFE4C99A0DBBABF /* Resources/BonusImages/bonus-sheet-19.webp */; };
+		31B0069A14D54100AC523C23 /* Resources/BonusImages/bonus-sheet-11.webp in Resources */ = {isa = PBXBuildFile; fileRef = A3309EEFCF9A4F74B79934B0 /* Resources/BonusImages/bonus-sheet-11.webp */; };
+		3E152805DF6F4141ADFFD30E /* Core/Networking/APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEFE06C1526043ACB3923820 /* Core/Networking/APIClient.swift */; };
+		3E9379EA5CBC4A0B9CE560BD /* Resources/BonusImages/bonus-sheet-03.webp in Resources */ = {isa = PBXBuildFile; fileRef = E5C19FCCED65488F9D38FEF5 /* Resources/BonusImages/bonus-sheet-03.webp */; };
+		49C88ABB2DC84F11AC4E1CE9 /* Resources/BonusImages/bonus-sheet-14.webp in Resources */ = {isa = PBXBuildFile; fileRef = 69AC12E489174E82ABDB1C88 /* Resources/BonusImages/bonus-sheet-14.webp */; };
+		49E648CA985F4335812D6A4C /* App/RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93BB423DFE04AA9984E777B /* App/RootTabView.swift */; };
+		4D5176BE8AE545D59386B14F /* Resources/BonusImages/bonus-sheet-18.webp in Resources */ = {isa = PBXBuildFile; fileRef = 746F2323D04244B2A4BF2FBD /* Resources/BonusImages/bonus-sheet-18.webp */; };
+		54ED795DE55B4105BE19A6EE /* Resources/BonusImages/bonus-sheet-13.webp in Resources */ = {isa = PBXBuildFile; fileRef = C332E0F245E049FC878216FB /* Resources/BonusImages/bonus-sheet-13.webp */; };
+		5DB56AE353EB4AB98C53E485 /* Resources/BonusImages/bonus-sheet-01.webp in Resources */ = {isa = PBXBuildFile; fileRef = 34C475DFCD1347FEBDA375F5 /* Resources/BonusImages/bonus-sheet-01.webp */; };
+		5E62DF43BFC246F498804ED5 /* Features/Game/GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2DF798A63D348AD8A3AB0CD /* Features/Game/GameView.swift */; };
+		600BAF5D8FD3480E910C6ECB /* Features/Game/GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10EF49259C0641A197831FF2 /* Features/Game/GameViewModel.swift */; };
+		61F371997E744F50A52F7232 /* Resources/BonusImages/bonus-sheet-02.webp in Resources */ = {isa = PBXBuildFile; fileRef = E746598AD6924F968414337E /* Resources/BonusImages/bonus-sheet-02.webp */; };
+		6CBD157D621442B193504B0C /* Resources/wechat-pay.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DADB65917C0F4D6893B504DA /* Resources/wechat-pay.jpg */; };
+		74C536333B75402596538155 /* DesignSystem/DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06B7E7F43DDB4E0FBCA941FA /* DesignSystem/DesignSystem.swift */; };
+		8116A3F91040418D90DB749D /* Resources/BonusImages/bonus-sheet-08.webp in Resources */ = {isa = PBXBuildFile; fileRef = 4C84B785BB7C4DE9A2EB0895 /* Resources/BonusImages/bonus-sheet-08.webp */; };
+		817C23098EB64FD69BFFF955 /* Core/Persistence/UserDefaultsStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2E513B5C9134A1CAED3153A /* Core/Persistence/UserDefaultsStore.swift */; };
+		8766B0DBB0394B1E805EE377 /* Features/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84FC19AFF02E49119689E102 /* Features/Settings/SettingsView.swift */; };
+		880173F0B4D44BAB90BB05A8 /* Features/Leaderboard/LeaderboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B17DB79DF59E41F1BCC54448 /* Features/Leaderboard/LeaderboardView.swift */; };
+		8AF9F51BCDA24DDEA55855F8 /* Resources/BonusImages/bonus-sheet-07.webp in Resources */ = {isa = PBXBuildFile; fileRef = 225138852ED94455902EA968 /* Resources/BonusImages/bonus-sheet-07.webp */; };
+		97E60D88E7E24D8BB88D754B /* Resources/BonusImages/bonus-sheet-16.webp in Resources */ = {isa = PBXBuildFile; fileRef = A47BDB908C384C39B12EFF7B /* Resources/BonusImages/bonus-sheet-16.webp */; };
+		A2C9EC5F0DB54901AF45CC04 /* Core/Models/GameModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 803E28608AC04032ADD6ED38 /* Core/Models/GameModels.swift */; };
+		A6D4040C2B3D43BD98F2287F /* Resources/BonusImages/bonus-sheet-09.webp in Resources */ = {isa = PBXBuildFile; fileRef = DBD434A99DC344E496DCE829 /* Resources/BonusImages/bonus-sheet-09.webp */; };
+		AE219AE82508477BA7DE3FF8 /* Resources/BonusImages/bonus-sheet-06.webp in Resources */ = {isa = PBXBuildFile; fileRef = A95477FF42AC4F6E95BCA109 /* Resources/BonusImages/bonus-sheet-06.webp */; };
+		B341D36E42C14309B04CB87D /* Resources/BonusImages/bonus-sheet-12.webp in Resources */ = {isa = PBXBuildFile; fileRef = ED93A4D5FC094EF98131E4F0 /* Resources/BonusImages/bonus-sheet-12.webp */; };
+		B793A2B7BDE44F2983CD668B /* Resources/BonusImages/bonus-sheet-04.webp in Resources */ = {isa = PBXBuildFile; fileRef = 9242FD7286E24D248A7DF68D /* Resources/BonusImages/bonus-sheet-04.webp */; };
+		E0B366BCD8F14C28B4C9ACAA /* Resources/BonusImages/bonus-sheet-17.webp in Resources */ = {isa = PBXBuildFile; fileRef = 1D3F577A9C6F4B328BBA98F4 /* Resources/BonusImages/bonus-sheet-17.webp */; };
+		EB38FA581DC44B9BB4F00A91 /* Resources/puzzle-data.json in Resources */ = {isa = PBXBuildFile; fileRef = 4E408ED9432F4D639DFD9E40 /* Resources/puzzle-data.json */; };
+		EB84C14140A54BDA954A80B9 /* Resources/BonusImages/bonus-sheet-15.webp in Resources */ = {isa = PBXBuildFile; fileRef = 2D76449F659D4532B288D24A /* Resources/BonusImages/bonus-sheet-15.webp */; };
+		F36CC58BC2344C8FABF786C9 /* Core/PuzzleEngine/PuzzleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5376A648E8554F24AAC797FD /* Core/PuzzleEngine/PuzzleEngine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06B7E7F43DDB4E0FBCA941FA /* DesignSystem/DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/DesignSystem.swift; sourceTree = "<group>"; };
+		10EF49259C0641A197831FF2 /* Features/Game/GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Game/GameViewModel.swift; sourceTree = "<group>"; };
+		1D3F577A9C6F4B328BBA98F4 /* Resources/BonusImages/bonus-sheet-17.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-17.webp"; sourceTree = "<group>"; };
+		225138852ED94455902EA968 /* Resources/BonusImages/bonus-sheet-07.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-07.webp"; sourceTree = "<group>"; };
+		28F3C80BF5CB4824B21D8141 /* App/NanamiCatApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/NanamiCatApp.swift; sourceTree = "<group>"; };
+		2D76449F659D4532B288D24A /* Resources/BonusImages/bonus-sheet-15.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-15.webp"; sourceTree = "<group>"; };
+		34C475DFCD1347FEBDA375F5 /* Resources/BonusImages/bonus-sheet-01.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-01.webp"; sourceTree = "<group>"; };
+		4C84B785BB7C4DE9A2EB0895 /* Resources/BonusImages/bonus-sheet-08.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-08.webp"; sourceTree = "<group>"; };
+		4E408ED9432F4D639DFD9E40 /* Resources/puzzle-data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Resources/puzzle-data.json"; sourceTree = "<group>"; };
+		5376A648E8554F24AAC797FD /* Core/PuzzleEngine/PuzzleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/PuzzleEngine/PuzzleEngine.swift; sourceTree = "<group>"; };
+		65A2610E6BDD459CBF053D3A /* DesignSystem/L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem/L10n.swift; sourceTree = "<group>"; };
+		69AC12E489174E82ABDB1C88 /* Resources/BonusImages/bonus-sheet-14.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-14.webp"; sourceTree = "<group>"; };
+		746F2323D04244B2A4BF2FBD /* Resources/BonusImages/bonus-sheet-18.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-18.webp"; sourceTree = "<group>"; };
+		7E13A2D0362944C38BC05F8D /* Features/Contribute/ContributeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Contribute/ContributeView.swift; sourceTree = "<group>"; };
+		803E28608AC04032ADD6ED38 /* Core/Models/GameModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Models/GameModels.swift; sourceTree = "<group>"; };
+		84FC19AFF02E49119689E102 /* Features/Settings/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/SettingsView.swift; sourceTree = "<group>"; };
+		8CAD8498FAFE4C99A0DBBABF /* Resources/BonusImages/bonus-sheet-19.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-19.webp"; sourceTree = "<group>"; };
+		9242FD7286E24D248A7DF68D /* Resources/BonusImages/bonus-sheet-04.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-04.webp"; sourceTree = "<group>"; };
+		A23A10955A644D31B00670AA /* NanamiCat.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NanamiCat.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3309EEFCF9A4F74B79934B0 /* Resources/BonusImages/bonus-sheet-11.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-11.webp"; sourceTree = "<group>"; };
+		A47BDB908C384C39B12EFF7B /* Resources/BonusImages/bonus-sheet-16.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-16.webp"; sourceTree = "<group>"; };
+		A95477FF42AC4F6E95BCA109 /* Resources/BonusImages/bonus-sheet-06.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-06.webp"; sourceTree = "<group>"; };
+		B17DB79DF59E41F1BCC54448 /* Features/Leaderboard/LeaderboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Leaderboard/LeaderboardView.swift; sourceTree = "<group>"; };
+		C332E0F245E049FC878216FB /* Resources/BonusImages/bonus-sheet-13.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-13.webp"; sourceTree = "<group>"; };
+		C93BB423DFE04AA9984E777B /* App/RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/RootTabView.swift; sourceTree = "<group>"; };
+		CDB6E7A7916649E8A4238C6B /* Resources/BonusImages/bonus-sheet-10.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-10.webp"; sourceTree = "<group>"; };
+		DADB65917C0F4D6893B504DA /* Resources/wechat-pay.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "Resources/wechat-pay.jpg"; sourceTree = "<group>"; };
+		DBD434A99DC344E496DCE829 /* Resources/BonusImages/bonus-sheet-09.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-09.webp"; sourceTree = "<group>"; };
+		E5C19FCCED65488F9D38FEF5 /* Resources/BonusImages/bonus-sheet-03.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-03.webp"; sourceTree = "<group>"; };
+		E746598AD6924F968414337E /* Resources/BonusImages/bonus-sheet-02.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-02.webp"; sourceTree = "<group>"; };
+		ED93A4D5FC094EF98131E4F0 /* Resources/BonusImages/bonus-sheet-12.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-12.webp"; sourceTree = "<group>"; };
+		EEFE06C1526043ACB3923820 /* Core/Networking/APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Networking/APIClient.swift; sourceTree = "<group>"; };
+		F1812A35489D46EE99C031CA /* Resources/BonusImages/bonus-sheet-05.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-05.webp"; sourceTree = "<group>"; };
+		F2DF798A63D348AD8A3AB0CD /* Features/Game/GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Game/GameView.swift; sourceTree = "<group>"; };
+		F2E513B5C9134A1CAED3153A /* Core/Persistence/UserDefaultsStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Persistence/UserDefaultsStore.swift; sourceTree = "<group>"; };
+		FC9EBD2C5B9E4D3090A9ACBD /* Resources/BonusImages/bonus-sheet-20.webp */ = {isa = PBXFileReference; lastKnownFileType = image.webp; path = "Resources/BonusImages/bonus-sheet-20.webp"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E1DFC3210F25409B8C416EF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5975BD7C306547BEAA13A8E9 /* NanamiCat */ = {
+			isa = PBXGroup;
+			children = (
+				28F3C80BF5CB4824B21D8141 /* App/NanamiCatApp.swift */,
+				C93BB423DFE04AA9984E777B /* App/RootTabView.swift */,
+				803E28608AC04032ADD6ED38 /* Core/Models/GameModels.swift */,
+				EEFE06C1526043ACB3923820 /* Core/Networking/APIClient.swift */,
+				F2E513B5C9134A1CAED3153A /* Core/Persistence/UserDefaultsStore.swift */,
+				5376A648E8554F24AAC797FD /* Core/PuzzleEngine/PuzzleEngine.swift */,
+				06B7E7F43DDB4E0FBCA941FA /* DesignSystem/DesignSystem.swift */,
+				65A2610E6BDD459CBF053D3A /* DesignSystem/L10n.swift */,
+				7E13A2D0362944C38BC05F8D /* Features/Contribute/ContributeView.swift */,
+				F2DF798A63D348AD8A3AB0CD /* Features/Game/GameView.swift */,
+				10EF49259C0641A197831FF2 /* Features/Game/GameViewModel.swift */,
+				B17DB79DF59E41F1BCC54448 /* Features/Leaderboard/LeaderboardView.swift */,
+				84FC19AFF02E49119689E102 /* Features/Settings/SettingsView.swift */,
+				4E408ED9432F4D639DFD9E40 /* Resources/puzzle-data.json */,
+				DADB65917C0F4D6893B504DA /* Resources/wechat-pay.jpg */,
+				34C475DFCD1347FEBDA375F5 /* Resources/BonusImages/bonus-sheet-01.webp */,
+				E746598AD6924F968414337E /* Resources/BonusImages/bonus-sheet-02.webp */,
+				E5C19FCCED65488F9D38FEF5 /* Resources/BonusImages/bonus-sheet-03.webp */,
+				9242FD7286E24D248A7DF68D /* Resources/BonusImages/bonus-sheet-04.webp */,
+				F1812A35489D46EE99C031CA /* Resources/BonusImages/bonus-sheet-05.webp */,
+				A95477FF42AC4F6E95BCA109 /* Resources/BonusImages/bonus-sheet-06.webp */,
+				225138852ED94455902EA968 /* Resources/BonusImages/bonus-sheet-07.webp */,
+				4C84B785BB7C4DE9A2EB0895 /* Resources/BonusImages/bonus-sheet-08.webp */,
+				DBD434A99DC344E496DCE829 /* Resources/BonusImages/bonus-sheet-09.webp */,
+				CDB6E7A7916649E8A4238C6B /* Resources/BonusImages/bonus-sheet-10.webp */,
+				A3309EEFCF9A4F74B79934B0 /* Resources/BonusImages/bonus-sheet-11.webp */,
+				ED93A4D5FC094EF98131E4F0 /* Resources/BonusImages/bonus-sheet-12.webp */,
+				C332E0F245E049FC878216FB /* Resources/BonusImages/bonus-sheet-13.webp */,
+				69AC12E489174E82ABDB1C88 /* Resources/BonusImages/bonus-sheet-14.webp */,
+				2D76449F659D4532B288D24A /* Resources/BonusImages/bonus-sheet-15.webp */,
+				A47BDB908C384C39B12EFF7B /* Resources/BonusImages/bonus-sheet-16.webp */,
+				1D3F577A9C6F4B328BBA98F4 /* Resources/BonusImages/bonus-sheet-17.webp */,
+				746F2323D04244B2A4BF2FBD /* Resources/BonusImages/bonus-sheet-18.webp */,
+				8CAD8498FAFE4C99A0DBBABF /* Resources/BonusImages/bonus-sheet-19.webp */,
+				FC9EBD2C5B9E4D3090A9ACBD /* Resources/BonusImages/bonus-sheet-20.webp */,
+			);
+			path = NanamiCat;
+			sourceTree = "<group>";
+		};
+		809623FE116041EA9457F9CF = {
+			isa = PBXGroup;
+			children = (
+				5975BD7C306547BEAA13A8E9 /* NanamiCat */,
+				B46554879D4748F1A21F3D8B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B46554879D4748F1A21F3D8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A23A10955A644D31B00670AA /* NanamiCat.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A23FB74F45914366B662DD4C /* NanamiCat */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A2CD39F654D048099B7D5D95 /* Build configuration list for PBXNativeTarget "NanamiCat" */;
+			buildPhases = (
+				9F9D1899E59D454AAADBB17E /* Sources */,
+				E1DFC3210F25409B8C416EF3 /* Frameworks */,
+				31C026006DF0491E9D733F25 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NanamiCat;
+			productName = NanamiCat;
+			productReference = A23A10955A644D31B00670AA /* NanamiCat.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D300558A22E84AE1ACF53822 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+			};
+			buildConfigurationList = 22D47D09872A41C18A497B48 /* Build configuration list for PBXProject "NanamiCat" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 809623FE116041EA9457F9CF;
+			productRefGroup = B46554879D4748F1A21F3D8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A23FB74F45914366B662DD4C /* NanamiCat */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		31C026006DF0491E9D733F25 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB38FA581DC44B9BB4F00A91 /* Resources/puzzle-data.json in Resources */,
+				6CBD157D621442B193504B0C /* Resources/wechat-pay.jpg in Resources */,
+				5DB56AE353EB4AB98C53E485 /* Resources/BonusImages/bonus-sheet-01.webp in Resources */,
+				61F371997E744F50A52F7232 /* Resources/BonusImages/bonus-sheet-02.webp in Resources */,
+				3E9379EA5CBC4A0B9CE560BD /* Resources/BonusImages/bonus-sheet-03.webp in Resources */,
+				B793A2B7BDE44F2983CD668B /* Resources/BonusImages/bonus-sheet-04.webp in Resources */,
+				14C6EB80C2E742F19957AC78 /* Resources/BonusImages/bonus-sheet-05.webp in Resources */,
+				AE219AE82508477BA7DE3FF8 /* Resources/BonusImages/bonus-sheet-06.webp in Resources */,
+				8AF9F51BCDA24DDEA55855F8 /* Resources/BonusImages/bonus-sheet-07.webp in Resources */,
+				8116A3F91040418D90DB749D /* Resources/BonusImages/bonus-sheet-08.webp in Resources */,
+				A6D4040C2B3D43BD98F2287F /* Resources/BonusImages/bonus-sheet-09.webp in Resources */,
+				0C2E266CE09A47089F2F2CD2 /* Resources/BonusImages/bonus-sheet-10.webp in Resources */,
+				31B0069A14D54100AC523C23 /* Resources/BonusImages/bonus-sheet-11.webp in Resources */,
+				B341D36E42C14309B04CB87D /* Resources/BonusImages/bonus-sheet-12.webp in Resources */,
+				54ED795DE55B4105BE19A6EE /* Resources/BonusImages/bonus-sheet-13.webp in Resources */,
+				49C88ABB2DC84F11AC4E1CE9 /* Resources/BonusImages/bonus-sheet-14.webp in Resources */,
+				EB84C14140A54BDA954A80B9 /* Resources/BonusImages/bonus-sheet-15.webp in Resources */,
+				97E60D88E7E24D8BB88D754B /* Resources/BonusImages/bonus-sheet-16.webp in Resources */,
+				E0B366BCD8F14C28B4C9ACAA /* Resources/BonusImages/bonus-sheet-17.webp in Resources */,
+				4D5176BE8AE545D59386B14F /* Resources/BonusImages/bonus-sheet-18.webp in Resources */,
+				1574D19CFA574D279E79F7C6 /* Resources/BonusImages/bonus-sheet-19.webp in Resources */,
+				0B0896EF309747E1B5CD3E79 /* Resources/BonusImages/bonus-sheet-20.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9F9D1899E59D454AAADBB17E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F882654EDF141E381D54277 /* App/NanamiCatApp.swift in Sources */,
+				49E648CA985F4335812D6A4C /* App/RootTabView.swift in Sources */,
+				A2C9EC5F0DB54901AF45CC04 /* Core/Models/GameModels.swift in Sources */,
+				3E152805DF6F4141ADFFD30E /* Core/Networking/APIClient.swift in Sources */,
+				817C23098EB64FD69BFFF955 /* Core/Persistence/UserDefaultsStore.swift in Sources */,
+				F36CC58BC2344C8FABF786C9 /* Core/PuzzleEngine/PuzzleEngine.swift in Sources */,
+				74C536333B75402596538155 /* DesignSystem/DesignSystem.swift in Sources */,
+				0255639DC6B34E0080E691DA /* DesignSystem/L10n.swift in Sources */,
+				0B05AE4F2C984FF4ACC856A7 /* Features/Contribute/ContributeView.swift in Sources */,
+				5E62DF43BFC246F498804ED5 /* Features/Game/GameView.swift in Sources */,
+				600BAF5D8FD3480E910C6ECB /* Features/Game/GameViewModel.swift in Sources */,
+				880173F0B4D44BAB90BB05A8 /* Features/Leaderboard/LeaderboardView.swift in Sources */,
+				8766B0DBB0394B1E805EE377 /* Features/Settings/SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		39B898548EAE4F3889B7B616 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "四格寻踪";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nanamicat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		94D5C7197B3940EC8469082B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "四格寻踪";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nanamicat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B41002EEEE72453A8D5841FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "四格寻踪";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nanamicat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EA58401BCC7047FDB57B012A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "四格寻踪";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nanamicat.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22D47D09872A41C18A497B48 /* Build configuration list for PBXProject "NanamiCat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39B898548EAE4F3889B7B616 /* Debug */,
+				B41002EEEE72453A8D5841FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A2CD39F654D048099B7D5D95 /* Build configuration list for PBXNativeTarget "NanamiCat" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				94D5C7197B3940EC8469082B /* Debug */,
+				EA58401BCC7047FDB57B012A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D300558A22E84AE1ACF53822 /* Project object */;
+}
